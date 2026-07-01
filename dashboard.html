@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendamentos — Navalha Barbearia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="dashboard.html" class="brand">
+      <img src="assets/logo.png" alt="Navalha Barbearia" class="logo-img logo-sm" />
+    </a>
+
+    <nav class="nav-links">
+      <a href="dashboard.html" class="active">Agendamentos</a>
+      <a href="#contato" id="link-contato">Contato</a>
+    </nav>
+
+    <div class="nav-right">
+      <span id="badge-admin" class="badge-admin" style="display:none;">Admin</span>
+      <button id="btn-logout" class="logout-btn">Sair</button>
+      <div class="avatar"><span id="avatar-inicial">?</span></div>
+    </div>
+  </header>
+
+  <main class="dash">
+    <div id="dash-grid" class="dash-grid">
+
+      <section class="panel">
+        <h2 class="panel-title">Lista de Agendamentos</h2>
+        <div id="lista-agendamentos" class="card-list"></div>
+      </section>
+
+      <section id="painel-clientes" class="panel" style="display:none;">
+        <h2 class="panel-title">Lista de Clientes</h2>
+        <div id="lista-clientes" class="card-list"></div>
+      </section>
+
+      <aside class="side-panel">
+        <h3 id="form-lateral-titulo" style="margin-top:0;font-weight:600;font-size:1rem;">Novo agendamento</h3>
+
+        <form id="form-agendamento">
+          <div id="campos-novo-agendamento">
+            <div class="field mono">
+              <label for="ag-data">Data</label>
+              <input type="date" id="ag-data" />
+            </div>
+            <div class="field mono">
+              <label for="ag-hora">Hora</label>
+              <input type="time" id="ag-hora" />
+            </div>
+            <div class="field">
+              <label for="ag-servico">Serviço</label>
+              <select id="ag-servico"></select>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="btn-concluir" type="submit" class="btn btn-primary btn-block">Concluir</button>
+            <button id="btn-cancelar" type="button" class="btn btn-danger btn-block">Cancelar</button>
+          </div>
+        </form>
+      </aside>
+
+    </div>
+
+    <section id="contato" style="margin-top:64px;">
+      <h2 class="panel-title">Contato</h2>
+      <p style="color:var(--text-muted);max-width:48ch;">
+        Fale com a Navalha Barbearia — em breve esta seção trará telefone,
+        endereço e horário de funcionamento.
+      </p>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

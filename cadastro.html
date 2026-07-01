@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastrar-se — Navalha Barbearia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="auth-shell">
+    <div class="auth-card">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Navalha Barbearia" class="logo-img logo-md" />
+      </a>
+
+      <h2>Criar conta</h2>
+      <p class="hint">Cadastre-se para começar a agendar</p>
+
+      <form id="form-cadastro" novalidate>
+        <div class="field">
+          <label for="cad-nome">Nome</label>
+          <input type="text" id="cad-nome" autocomplete="name" required />
+        </div>
+        <div class="field mono">
+          <label for="cad-numero">Numero</label>
+          <input type="tel" id="cad-numero" placeholder="0000-0000" autocomplete="tel" required />
+        </div>
+        <div class="field">
+          <label for="cad-email">Email</label>
+          <input type="email" id="cad-email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="cad-senha">Senha</label>
+          <input type="password" id="cad-senha" autocomplete="new-password" required />
+        </div>
+
+        <p id="cadastro-msg" class="form-msg" role="status"></p>
+
+        <button type="submit" class="btn btn-primary btn-block">Cadastrar-se</button>
+      </form>
+
+      <p class="auth-footer">Já tem conta? <a href="login.html">Entrar</a></p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
